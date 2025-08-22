@@ -1,38 +1,117 @@
-.App {
+*{
+  margin: 0px;
+  padding: 0px;
+}
+
+.todolist{
+  width: 1170px;
+  margin: auto;
+  background-color: #61dafb;
+  border-radius: 20px;
+}
+h1{
   text-align: center;
+  padding: 10px 0px;
+  margin: 20px;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+form{
+  width:80%;
+  margin: auto;
   display: flex;
-  flex-direction: column;
+  height: 50px;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+form input{
+  flex-basis: 80%;
+}
+form button{
+  flex-basis: 20%;
+}
+
+.todoitem{
+  width: 80%;
+  margin: auto;
+  background-color: #61dafb;
+  margin-bottom: 20px;
+  position: relative;
+  
+}
+.todoitem{
+  border-radius: 20px;
+}
+.todoitem ul li{
+  list-style: none;
+  display: flex;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 10px;
+  background-color: rgb(96, 170, 166);
 }
 
-.App-link {
-  color: #61dafb;
+.todoitem ul li span{
+  position: absolute;
+  right: 20px;
+  height: 30px;
+  width: 30px;
+  border: 1px solid white;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 25px;
+}
+ 
+.todoitem ul li span:hover{
+  background-color: aliceblue;
+  cursor: pointer;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.linethrough{
+  text-decoration: line-through;
+  background-color: rgb(250, 241, 161) !important;
 }
+
+li:hover{
+  cursor: pointer;
+}
+
+.tabsouter{
+  width: 1170px;
+  margin: auto;
+}
+.tabsouter h1{
+  text-align: left;
+}
+.tabsouter ul{
+  display: flex;
+  gap: 20px;
+}
+.tabsouter ul li{
+  list-style: none;
+}
+
+.tabsouter ul li button{
+  background-color: #bdedfa;
+  padding: 10px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.activeButton{
+  background-color: #b9dee9 !important;
+}
+
+.tabsouter ul li button:hover{
+  background-color:#b9dee9 ;
+}
+
+.tabsouter p{
+  background-color: antiquewhite;
+  margin: auto;
+  margin-top: 20px !important;
+  border-radius: 5px;
+  padding: 20px;
+  line-height: 25px;
+}
+
